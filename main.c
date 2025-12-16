@@ -83,9 +83,9 @@ int main(void) {
 	SetConsoleTextAttribute(hconsole, 7);
 
 	int messagecount = 0;
-	while (messagecount < 1000) {
+	while (messagecount < 5) {
 
-		printf("Enter your message: ");
+		printf("\nEnter your message: ");
 		message = malloc(2000);
 		if (!message) {
 			printf("malloc failed\n");
@@ -110,7 +110,7 @@ int main(void) {
 		// 	return 1;
 		// }
 		SetConsoleTextAttribute(hconsole, 2);
-		puts("Data Send\n");
+		printf("Data Sent\n");
 		SetConsoleTextAttribute(hconsole, 7);
 
 		//Receive a reply from the server
@@ -119,7 +119,7 @@ int main(void) {
 			puts("recv failed");
 		}
 
-		puts("Reply received\n");
+		puts("Reply received");
 
 		//Add a NULL terminating character to make it a proper string before printing
 		server_reply[recv_size] = '\0';
